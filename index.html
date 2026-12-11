@@ -10,29 +10,41 @@
 <body>
     <main>
         <section class="hero">
-            <nav aria-label="Main navigation">
+            <nav aria-label="Main navigation" data-i18n-aria-label="navLabel">
                 <div class="brand">
                     <span class="brand-mark">ED</span>
                     Era Digital
                 </div>
-                <a href="#gratitude">My gratitude</a>
+                <div class="nav-actions">
+                    <a href="#gratitude" data-i18n="navGratitude">My gratitude</a>
+                    <div class="language-switch" role="group" aria-label="Select language" data-i18n-aria-label="languageLabel">
+                        <button class="language-option" type="button" data-language="en" aria-label="English" aria-pressed="true">
+                            <span aria-hidden="true">🇺🇸</span>
+                            <span>EN</span>
+                        </button>
+                        <button class="language-option" type="button" data-language="es" aria-label="Español" aria-pressed="false">
+                            <span aria-hidden="true">🇪🇸</span>
+                            <span>ES</span>
+                        </button>
+                    </div>
+                </div>
             </nav>
 
             <div class="hero-content">
                 <div>
-                    <p class="eyebrow">Internship experience</p>
-                    <h1>My time at <em>Era Digital.</em></h1>
-                    <p class="intro">
+                    <p class="eyebrow" data-i18n="heroEyebrow">Internship experience</p>
+                    <h1><span data-i18n="heroTitle">My time at</span> <em data-i18n="companyTitle">Era Digital.</em></h1>
+                    <p class="intro" data-i18n="heroIntro">
                         During this internship, I discovered how ideas become real digital solutions.
                         I strengthened my skills, faced new challenges, and learned the value of
                         curiosity, collaboration, and continuous growth.
                     </p>
                 </div>
 
-                <aside class="experience-card" aria-label="Internship highlights">
-                    <span class="number">01 / The experience</span>
-                    <h2>Learning by doing</h2>
-                    <p>
+                <aside class="experience-card" aria-label="Internship highlights" data-i18n-aria-label="experienceLabel">
+                    <span class="number" data-i18n="experienceNumber">01 / The experience</span>
+                    <h2 data-i18n="experienceTitle">Learning by doing</h2>
+                    <p data-i18n="experienceDescription">
                         Every task was an opportunity to improve. I gained practical experience,
                         grew in confidence, and learned to contribute as part of a professional team.
                     </p>
@@ -42,42 +54,163 @@
 
         <section class="gratitude" id="gratitude">
             <div class="gratitude-inner">
-                <p class="eyebrow">With appreciation</p>
-                <h2>Thank you, team.</h2>
+                <p class="eyebrow" data-i18n="gratitudeEyebrow">With appreciation</p>
+                <h2 data-i18n="gratitudeTitle">Thank you, team.</h2>
                 <blockquote>
-                    I am deeply grateful to the <strong>Era Digital team</strong> for sharing their
-                    knowledge, trusting me with meaningful work, and supporting me throughout this
-                    experience. You did not only help me build technical skills—you helped me grow
-                    professionally and personally.
+                    <span data-i18n="gratitudeBefore">I am deeply grateful to the</span>
+                    <strong data-i18n="gratitudeTeam">Era Digital team</strong>
+                    <span data-i18n="gratitudeAfter">for sharing their knowledge, trusting me with meaningful work, and supporting me throughout this experience. You did not only help me build technical skills—you helped me grow professionally and personally.</span>
                 </blockquote>
             </div>
         </section>
 
-        <section class="gratitude_per_person">
-            <div class="gratitude_per_person_inner">
-                <p class="eyebrow">Special thanks</p>
-                <h2>To the people who made this experience unforgettable.</h2>
-                <ul>
-                    <li>
-                        <img src="images/john_doe.jpg" alt="John Doe" class="person-image">
-                        <strong>John Doe</strong> – For mentoring me and guiding me through complex tasks.
+        <section class="people-section" aria-labelledby="people-title">
+            <div class="people-inner">
+                <p class="eyebrow" data-i18n="peopleEyebrow">Special thanks</p>
+                <h2 id="people-title" data-i18n="peopleTitle">The people behind the experience.</h2>
+                <p class="people-intro" data-i18n="peopleIntro">
+                    I’m thankful for the kindness, guidance, and knowledge each person shared with me.
+                </p>
+                <ul class="people-grid">
+                    <li class="person-card">
+                        <div class="person-heading">
+                            <span class="person-avatar" aria-hidden="true">LM</span>
+                            <h3>Luis Manrique</h3>
+                        </div>
+                        <p class="person-description" data-i18n="luisDescription">
+                            Thank you for being a supportive leader, offering valuable guidance, and
+                            always helping me find a way forward.
+                        </p>
+                        <div class="person-skills">
+                            <h4 data-i18n="skillsTitle">Skills I admire</h4>
+                            <ul class="skills-list">
+                                <li data-i18n="skillLeadership">Leadership</li>
+                                <li data-i18n="skillCommunication">Communication</li>
+                                <li data-i18n="skillProblemSolving">Problem-solving</li>
+                                <li data-i18n="skillMentorship">Mentorship</li>
+                            </ul>
+                        </div>
                     </li>
-                    <li>
-                        <img src="images/jane_smith.jpg" alt="Jane Smith" class="person-image">
-                        <strong>Jane Smith</strong> – For her patience and encouragement during challenging projects.
+                    <li class="person-card">
+                        <div class="person-heading">
+                            <span class="person-avatar" aria-hidden="true">JS</span>
+                            <h3>Jane Smith</h3>
+                        </div>
+                        <p class="person-description" data-i18n="janeDescription">
+                            Thank you for your patience and encouragement, especially during challenging projects.
+                        </p>
                     </li>
-                    <li>
-                        <img src="images/emily_johnson.jpg" alt="Emily Johnson" class="person-image">
-                        <strong>Emily Johnson</strong> – For sharing her expertise and inspiring me to think creatively.
+                    <li class="person-card">
+                        <div class="person-heading">
+                            <span class="person-avatar" aria-hidden="true">EJ</span>
+                            <h3>Emily Johnson</h3>
+                        </div>
+                        <p class="person-description" data-i18n="emilyDescription">
+                            Thank you for sharing your expertise and inspiring me to think creatively.
+                        </p>
                     </li>
                 </ul>
-            </div>      
+            </div>
         </section>
 
     </main>
 
     <footer>
-        A chapter of learning · Era Digital Internship
+        <span data-i18n="footerText">A chapter of learning · Era Digital Internship</span>
     </footer>
+    <script>
+        const translations = {
+            en: {
+                navLabel: "Main navigation",
+                navGratitude: "My gratitude",
+                languageLabel: "Select language",
+                pageTitle: "My Internship | Era Digital",
+                pageDescription: "My internship experience at Era Digital",
+                heroEyebrow: "Internship experience",
+                heroTitle: "My time at",
+                companyTitle: "Era Digital.",
+                heroIntro: "During this internship, I discovered how ideas become real digital solutions. I strengthened my skills, faced new challenges, and learned the value of curiosity, collaboration, and continuous growth.",
+                experienceLabel: "Internship highlights",
+                experienceNumber: "01 / The experience",
+                experienceTitle: "Learning by doing",
+                experienceDescription: "Every task was an opportunity to improve. I gained practical experience, grew in confidence, and learned to contribute as part of a professional team.",
+                gratitudeEyebrow: "With appreciation",
+                gratitudeTitle: "Thank you, team.",
+                gratitudeBefore: "I am deeply grateful to the",
+                gratitudeTeam: "Era Digital team",
+                gratitudeAfter: "for sharing their knowledge, trusting me with meaningful work, and supporting me throughout this experience. You did not only help me build technical skills—you helped me grow professionally and personally.",
+                peopleEyebrow: "Special thanks",
+                peopleTitle: "The people behind the experience.",
+                peopleIntro: "I’m thankful for the kindness, guidance, and knowledge each person shared with me.",
+                luisDescription: "Thank you for being a supportive leader, offering valuable guidance, and always helping me find a way forward.",
+                skillsTitle: "Skills I admire",
+                skillLeadership: "Leadership",
+                skillCommunication: "Communication",
+                skillProblemSolving: "Problem-solving",
+                skillMentorship: "Mentorship",
+                janeDescription: "Thank you for your patience and encouragement, especially during challenging projects.",
+                emilyDescription: "Thank you for sharing your expertise and inspiring me to think creatively.",
+                footerText: "A chapter of learning · Era Digital Internship"
+            },
+            es: {
+                navLabel: "Navegación principal",
+                navGratitude: "Agradecer",
+                languageLabel: "Seleccionar idioma",
+                pageTitle: "Mi pasantía | Era Digital",
+                pageDescription: "Mi experiencia de pasantía en Era Digital",
+                heroEyebrow: "Experiencia de pasantía",
+                heroTitle: "Mi experiencia en",
+                companyTitle: "Era Digital.",
+                heroIntro: "Durante esta pasantía, descubrí cómo las ideas se convierten en soluciones digitales. Fortalecí mis habilidades, enfrenté nuevos retos y aprendí el valor de la curiosidad, la colaboración y el crecimiento continuo.",
+                experienceLabel: "Lo más destacado de la pasantía",
+                experienceNumber: "01 / La experiencia",
+                experienceTitle: "Aprender haciendo",
+                experienceDescription: "Cada tarea fue una oportunidad para mejorar. Adquirí experiencia práctica, gané confianza y aprendí a contribuir como parte de un equipo profesional.",
+                gratitudeEyebrow: "Con gratitud",
+                gratitudeTitle: "Gracias, equipo.",
+                gratitudeBefore: "Estoy profundamente agradecido con el",
+                gratitudeTeam: "equipo de Era Digital",
+                gratitudeAfter: "por compartir sus conocimientos, confiarme tareas importantes y apoyarme durante toda esta experiencia. No solo me ayudaron a desarrollar habilidades técnicas, sino también a crecer profesional y personalmente.",
+                peopleEyebrow: "Un agradecimiento especial",
+                peopleTitle: "Las personas que hicieron especial esta experiencia.",
+                peopleIntro: "Agradezco la amabilidad, la orientación y los conocimientos que cada persona compartió conmigo.",
+                luisDescription: "Gracias por ser un líder que brinda apoyo, ofrecer valiosos consejos y ayudarme siempre a encontrar una solución.",
+                skillsTitle: "Habilidades que admiro",
+                skillLeadership: "Liderazgo",
+                skillCommunication: "Comunicación",
+                skillProblemSolving: "Resolución de problemas",
+                skillMentorship: "Mentoría",
+                janeDescription: "Gracias por tu paciencia y apoyo, especialmente durante los proyectos más desafiantes.",
+                emilyDescription: "Gracias por compartir tu experiencia e inspirarme a pensar de manera creativa.",
+                footerText: "Un capítulo de aprendizaje · Pasantía en Era Digital"
+            }
+        };
+
+        const languageButtons = document.querySelectorAll(".language-option");
+
+        function setLanguage(language) {
+            const languageTranslations = translations[language];
+            if (!languageTranslations) {
+                return;
+            }
+
+            document.documentElement.lang = language;
+            document.title = languageTranslations.pageTitle;
+            document.querySelector('meta[name="description"]').content = languageTranslations.pageDescription;
+            document.querySelectorAll("[data-i18n]").forEach((element) => {
+                element.textContent = languageTranslations[element.dataset.i18n];
+            });
+            document.querySelectorAll("[data-i18n-aria-label]").forEach((element) => {
+                element.setAttribute("aria-label", languageTranslations[element.dataset.i18nAriaLabel]);
+            });
+            languageButtons.forEach((button) => {
+                button.setAttribute("aria-pressed", String(button.dataset.language === language));
+            });
+        }
+
+        languageButtons.forEach((button) => {
+            button.addEventListener("click", () => setLanguage(button.dataset.language));
+        });
+    </script>
 </body>
 </html>
