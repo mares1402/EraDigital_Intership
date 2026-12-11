@@ -405,6 +405,11 @@
             list-style: none;
         }
 
+        .people-grid.people-grid--centered {
+            grid-template-columns: repeat(2, minmax(0, 360px));
+            justify-content: center;
+        }
+
         .person-card {
             min-width: 0;
             padding: 30px 28px;
@@ -502,6 +507,10 @@
                 grid-template-columns: 1fr;
                 gap: 16px;
                 margin-top: 34px;
+            }
+
+            .people-grid.people-grid--centered {
+                grid-template-columns: 1fr;
             }
 
             .person-card {
